@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FormFaker - The Ultimate Form Testing Tool</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Tajawal:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Decorative Background Shapes -->
+    <div class="decorative-shape shape-1"></div>
+    <div class="decorative-shape shape-2"></div>
+    <div class="decorative-shape shape-3"></div>
+    <div class="decorative-shape shape-4"></div>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="hero-title">
+                <h1>FORM<br>FAKER</h1>
+            </div>
+
+            <div id="tool" class="tool-wrapper">
+                <!-- Form Configuration Section -->
+                <div class="config-section">
+                    <h2>إعداد النموذج</h2>
+                    
+                    <div class="form-group">
+                        <label for="appscript-url">رابط الهدف</label>
+                        <input type="url" id="appscript-url" placeholder="https://script.google.com/macros/s/.../exec" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="request-count">الكمية</label>
+                            <input type="number" id="request-count" min="1" value="10" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="delay">التأخير (ميللي ثانية)</label>
+                            <input type="number" id="delay" min="0" value="1000" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dynamic Fields Section -->
+                <div class="fields-section">
+                    <div class="section-header">
+                        <h2>حقول النموذج</h2>
+                        <button type="button" id="add-field-btn" class="add-btn">+ إضافة حقل</button>
+                    </div>
+                    
+                    <div id="dynamic-fields">
+                        <!-- Dynamic fields will be added here -->
+                    </div>
+                </div>
+
+                <!-- Control Buttons -->
+                <div class="control-section">
+                    <button type="button" id="start-btn" class="primary-btn">بدء الإرسال</button>
+                    <button type="button" id="stop-btn" class="secondary-btn" style="display: none;">إيقاف</button>
+                </div>
+
+                <!-- Status Section -->
+                <div id="status-container" style="display: none;">
+                    <div id="progress-bar-container">
+                        <div id="progress-bar"></div>
+                    </div>
+                    <div id="status-log"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+
+    <footer class="footer">
+        <p>&copy; 2025 FormFaker. Created by tahaayman.</p>
+    </footer>
+</body>
+</html>
